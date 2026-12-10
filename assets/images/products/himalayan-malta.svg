@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title desc">
+  <title id="title">Himalayan Malta oranges</title><desc id="desc">Golden Malta oranges with fresh green leaves.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e6f0df"/><stop offset="1" stop-color="#f7edcf"/></linearGradient><radialGradient id="orange" cx="35%" cy="30%"><stop stop-color="#ffd978"/><stop offset=".7" stop-color="#f49a2e"/><stop offset="1" stop-color="#d76c1f"/></radialGradient></defs>
+  <rect width="320" height="220" rx="22" fill="url(#bg)"/><path d="M0 176q80-37 160-3t160-4v51H0Z" fill="#8ea278"/><path d="M55 150q33-52 78-36-17 33-61 47m105-48q32-53 77-37-15 33-60 48m-29 54q35-50 78-34-18 32-62 45" fill="#47734b"/>
+  <circle cx="111" cy="129" r="43" fill="url(#orange)"/><circle cx="202" cy="124" r="48" fill="url(#orange)"/><circle cx="158" cy="168" r="39" fill="url(#orange)"/>
+  <path d="M110 85q-2-12 5-18m87 8q-2-12 5-18m-50 72q-2-12 5-18" fill="none" stroke="#76563a" stroke-width="5" stroke-linecap="round"/><path d="M112 69q18-20 35-6-12 15-35 6m88-6q18-20 35-5-13 14-35 5m-38 62q17-19 33-5-12 14-33 5" fill="#4d7b4b"/><circle cx="97" cy="112" r="8" fill="#fff" opacity=".23"/><circle cx="188" cy="106" r="9" fill="#fff" opacity=".23"/><circle cx="147" cy="154" r="7" fill="#fff" opacity=".22"/>
+</svg>
